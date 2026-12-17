@@ -126,7 +126,16 @@
     @media(max-width:800px){.nav-inner{align-items:flex-start;flex-direction:column;padding:17px 0 12px;gap:12px}.nav-links{justify-content:flex-start;gap:2px 18px}.nav-links a{font-size:12px}.editorial-grid{grid-template-columns:1fr;gap:30px}.axis-grid,.resource-grid{grid-template-columns:1fr}.resource-card{min-height:190px}.hero-inner{padding:72px 0}.section{padding:70px 0}section{scroll-margin-top:145px}}
     @media(max-width:520px){.hero-organizers{position:static;width:fit-content;max-width:100%;margin-bottom:24px}.hero-organizers .logo-item{height:44px}.hero-support{padding:14px;margin-top:30px}.support-logos{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;flex-basis:100%}.support-logos .logo-item,.support-logos .xwide{height:56px;justify-content:center}.support-logos .xwide{grid-column:1/-1;height:44px}.container{width:min(100% - 36px,1160px)}.hero-inner{padding:57px 0 65px}.hero-meta{gap:8px}.meta-pill{font-size:12px}.hero-actions .button{width:100%}.editorial-copy{padding-left:20px;font-size:16px}.video-panel{padding:27px 20px}.video-grid{grid-template-columns:1fr}.video-link{font-size:14px}.footer-inner{flex-direction:column}section{scroll-margin-top:175px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
-  </style>
+  
+    .axis-grid{grid-template-columns:1fr;gap:20px}
+    .axis-card{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:30px;padding:30px 34px;scroll-margin-top:145px}
+    .axis-card .axis-number{margin-bottom:10px}
+    .axis-card h3{font-size:clamp(21px,2.4vw,27px);margin-bottom:10px}
+    .axis-card p{max-width:800px;font-size:16px}
+    .axis-access .button{background:var(--navy);color:#fff;white-space:nowrap}
+    .axis-access .button:hover{background:var(--navy2)}
+    @media(max-width:800px){.axis-card{grid-template-columns:1fr;gap:20px;padding:25px}.axis-access .button{width:100%;white-space:normal;text-align:center}}
+</style>
   
   
   
@@ -233,20 +242,35 @@
       <h2 id="axes-title">Tres ejes del encuentro</h2>
      </div>
      <div class="axis-grid">
-      <article id="eje-01" class="axis-card canva-card">
-       <div class="axis-number canva-tag">EJE 01</div>
-       <h3>Conocimiento y comprensión del riesgo</h3>
-       <p>Investigación aplicada, integración curricular, semilleros de investigación, ciencia abierta y lectura participativa del riesgo en los territorios.</p>
+      <article id="eje-01" class="axis-card canva-card" aria-labelledby="eje-01-title">
+       <div class="axis-content">
+        <div class="axis-number canva-tag">EJE 01</div>
+        <h3 id="eje-01-title">Conocimiento y comprensión del riesgo de desastres en las IES</h3>
+        <p>Este eje abordó la investigación aplicada, la formación y la apropiación social del conocimiento para comprender las amenazas, las vulnerabilidades y los riesgos en los campus y territorios.</p>
+       </div>
+       <div class="axis-access">
+        <a id="padlet-eje-01" class="button button-primary" href="https://padlet.com/campusvirtual20/eje-1-conocimiento-y-comprension-del-riesgo-de-desastres-en--zpgfpsnd2yber2x9" target="_blank" rel="noopener noreferrer">Consultar Padlet del eje 1 <span aria-hidden="true">↗</span></a>
+       </div>
       </article>
-      <article id="eje-02" class="axis-card canva-card">
-       <div class="axis-number canva-tag">EJE 02</div>
-       <h3>Reducción del riesgo y planificación</h3>
-       <p>Incorporación de la GRD en los Planes de Desarrollo Institucional, PGRDEPP, infraestructura segura, sostenibilidad y continuidad misional.</p>
+      <article id="eje-02" class="axis-card canva-card" aria-labelledby="eje-02-title">
+       <div class="axis-content">
+        <div class="axis-number canva-tag">EJE 02</div>
+        <h3 id="eje-02-title">Reducción del riesgo desde la planificación universitaria</h3>
+        <p>Se compartieron experiencias sobre la incorporación de la gestión del riesgo en los planes institucionales, la prevención, la infraestructura segura y la continuidad de las funciones misionales.</p>
+       </div>
+       <div class="axis-access">
+        <a id="padlet-eje-02" class="button button-primary" href="https://padlet.com/campusvirtual20/eje-2-reduccion-del-riesgo-desde-la-planificacion-universita-mf129fuucwseq4j5" target="_blank" rel="noopener noreferrer">Consultar Padlet del eje 2 <span aria-hidden="true">↗</span></a>
+       </div>
       </article>
-      <article id="eje-03" class="axis-card canva-card">
-       <div class="axis-number canva-tag">EJE 03</div>
-       <h3>Manejo de desastres y gobernanza</h3>
-       <p>Toma de decisiones basada en evidencia, articulación interinstitucional con el SNGRD y fortalecimiento de capacidades de respuesta comunitaria.</p>
+      <article id="eje-03" class="axis-card canva-card" aria-labelledby="eje-03-title">
+       <div class="axis-content">
+        <div class="axis-number canva-tag">EJE 03</div>
+        <h3 id="eje-03-title">Manejo de desastres y gobernanza universitaria</h3>
+        <p>Este eje reunió reflexiones sobre preparación, respuesta, recuperación y coordinación interinstitucional, destacando la toma de decisiones y el fortalecimiento de las capacidades universitarias ante emergencias.</p>
+       </div>
+       <div class="axis-access">
+        <a id="padlet-eje-03" class="button button-primary" href="https://padlet.com/campusvirtual20/eje-3-manejo-de-desastres-y-gobernanza-universitaria-e42ys357c1jp4zor" target="_blank" rel="noopener noreferrer">Consultar Padlet del eje 3 <span aria-hidden="true">↗</span></a>
+       </div>
       </article>
      </div>
     </div>
